@@ -99,7 +99,7 @@ We welcome contributions! To get started with development:
 ### Development Environment
 
 - **Node.js 20.8.1 or higher** required
-- Uses **pnpm** as the package manager
+- Uses **pnpm** as the package manager, with the version pinned in `package.json` and managed by **[Corepack][corepack]**
 - Code follows ESLint and Prettier configurations
 - Uses **[Husky][husky]** and **[Lint-Staged][lint-staged]** for pre-commit checks
 - **[Jest][jest]** for testing
@@ -114,6 +114,7 @@ We welcome contributions! To get started with development:
     ```
 2. Install dependencies
     ```shell
+    corepack enable
     pnpm install
     ```
 3. Integrate git hooks
@@ -153,6 +154,8 @@ We welcome contributions! To get started with development:
 ## License
 
 MIT
+
+[corepack]: https://github.com/nodejs/corepack
 
 [husky]: https://typicode.github.io/husky
 

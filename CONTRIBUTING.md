@@ -14,6 +14,7 @@ environment, make changes, and submit your contributions.
     ```
 3. **Install Dependencies**
     ```shell
+    corepack enable
     pnpm install
     ```
 4. Follow [Development Workflow][development-workflow] in the `README.md` file.
