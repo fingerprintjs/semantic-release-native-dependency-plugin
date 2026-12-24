@@ -14,6 +14,7 @@ environment, make changes, and submit your contributions.
     ```
 3. **Install Dependencies**
     ```shell
+    npm install -g corepack # only needed on Node.js 25+, which no longer bundles it
     corepack enable
     pnpm install
     ```

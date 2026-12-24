@@ -114,6 +114,7 @@ We welcome contributions! To get started with development:
     ```
 2. Install dependencies
     ```shell
+    npm install -g corepack # only needed on Node.js 25+, which no longer bundles it
     corepack enable
     pnpm install
     ```
