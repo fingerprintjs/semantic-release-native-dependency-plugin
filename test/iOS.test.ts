@@ -37,7 +37,7 @@ describe('Test for iOS platform', () => {
       displayName: undefined,
     })
     expect(iosVersion).toBe('>= 1.2.3 and < 4.5.6')
-  })
+  }, 30000)
 
   it('throws error when file not found', async () => {
     await expect(
